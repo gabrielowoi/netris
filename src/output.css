@@ -1913,6 +1913,9 @@
   .gap-7 {
     gap: calc(var(--spacing) * 7);
   }
+  .overflow-y-auto {
+    overflow-y: auto;
+  }
   @layer daisyui.l1.l2 {
     .menu-sm {
       --menu-paged-page-top: 2.125rem;
