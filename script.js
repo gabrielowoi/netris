@@ -5,7 +5,7 @@ window.addEventListener('scroll', () => {
         navbarElement.classList.remove('bg-black', 'text-white/75');
         navbarElement.classList.add('bg-neutral-100', 'text-black/75');
         hamburgarBtn.classList.remove('text-white');
-        hamburgarBtn.classList.add('text-black-75', 'font-semibold');
+        hamburgarBtn.classList.add('text-black/75', 'font-semibold');
     }else{
         navbarElement.classList.add('bg-black', 'text-white/75');
         navbarElement.classList.remove('bg-neutral-100', 'text-black/75');
