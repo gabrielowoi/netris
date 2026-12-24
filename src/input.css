@@ -1,0 +1,9 @@
+@import "tailwindcss";
+@plugin "daisyui";
+.dropdown .drop-content{
+    transform: translateY(-12px);
+    transition: transform 1s ease, opacity 1s ease;
+}
+.dropdown .focus-within .drop-content{
+    transform: translateY(0);
+}
